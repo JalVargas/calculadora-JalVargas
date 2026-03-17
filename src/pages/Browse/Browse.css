@@ -1,0 +1,62 @@
+/* Browse — NFLOX-33 */
+.browse {
+  background: #141414;
+  min-height: 100vh;
+}
+
+.browse__rows {
+  padding-top: 16px;
+}
+
+/* Loading state — NFLOX-42 */
+.browse__loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  gap: 16px;
+  color: #e5e5e5;
+}
+
+.browse__spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid rgba(255, 255, 255, 0.1);
+  border-top-color: #e50914;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Error state — NFLOX-41 */
+.browse__error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  gap: 16px;
+  color: #e5e5e5;
+  text-align: center;
+  padding: 0 4%;
+}
+
+.browse__retry-btn {
+  background: #e50914;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.browse__retry-btn:hover {
+  opacity: 0.85;
+}

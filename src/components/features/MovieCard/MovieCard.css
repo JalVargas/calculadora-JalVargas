@@ -1,0 +1,82 @@
+/* MovieCard — NFLOX-27, NFLOX-48 (animaciones), NFLOX-49 (lazy loading) */
+.movie-card {
+  position: relative;
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: pointer;
+  flex-shrink: 0;
+  width: 185px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  outline: none;
+  background: #2a2a2a;
+}
+
+.movie-card:hover,
+.movie-card:focus {
+  transform: scale(1.08);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.8);
+  z-index: 10;
+}
+
+.movie-card__image-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2/3;
+}
+
+.movie-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.movie-card__image-fallback {
+  display: none;
+  position: absolute;
+  inset: 0;
+  background: #333;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #e50914;
+}
+
+/* Overlay con info — visible en hover */
+.movie-card__overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 24px 10px 10px;
+  background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.movie-card:hover .movie-card__overlay,
+.movie-card:focus .movie-card__overlay {
+  opacity: 1;
+}
+
+.movie-card__title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.movie-card__meta {
+  display: flex;
+  gap: 8px;
+  font-size: 0.7rem;
+  color: #e5e5e5;
+}
+
+.movie-card__rating {
+  color: #f5c518;
+}

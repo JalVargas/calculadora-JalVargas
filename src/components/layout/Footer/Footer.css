@@ -1,0 +1,58 @@
+/* Footer — NFLOX-24 */
+.footer {
+  background: #141414;
+  color: #737373;
+  padding: 60px 4% 30px;
+  margin-top: auto;
+}
+
+.footer__container {
+  max-width: 1000px;
+}
+
+.footer__tagline {
+  font-size: 0.875rem;
+  margin-bottom: 24px;
+}
+
+.footer__phone {
+  color: #737373;
+}
+
+.footer__links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  gap: 12px;
+}
+
+.footer__link {
+  color: #737373;
+  text-decoration: none;
+  font-size: 0.75rem;
+  transition: color 0.2s;
+}
+
+.footer__link:hover {
+  color: #e5e5e5;
+  text-decoration: underline;
+}
+
+.footer__copyright {
+  font-size: 0.75rem;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .footer__links {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .footer__links {
+    grid-template-columns: 1fr;
+  }
+}
